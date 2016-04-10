@@ -1,5 +1,5 @@
 # Genesis overview
-The Genesis family of software-defined radios are very high performance direct conversion software-defined radios that are designed by Tasa YU1LM and sold by Nick VK2DX as PCB board kits. Parts are available from Bruce KF1Z. Online support is available through the very active Genesis SDR Yahoo! group, as well as live support via FreeNode IRC servers, channel ##genesis.
+The Genesis family of software-defined radios are very high performance direct conversion software-defined radios that are designed by Tasa YU1LM and sold by Nick VK2DX as PCB board kits. Parts are available from Bruce KF1Z. Online support is available through the very active [Genesis SDR Yahoo! group](https://groups.yahoo.com/neo/groups/GenesisRadio/info), as well as live support via [FreeNode IRC servers, channel ##genesis](irc://irc.freenode.net/##genesis).
 
 ## [[Direct Conversion]] [[Software Defined Radio]] (SDR) Kits and Brief Description
 * [[G11]] 5 band customisable
