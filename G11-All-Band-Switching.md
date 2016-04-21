@@ -1,6 +1,6 @@
 # G11 Multi BP/LPF Overview
 The G11 Multi BP/LPF, or "G11 All Band Switching" board allows the G11 to receive and transmit over the following frequencies / bands:
-table border="0" cellpadding="1" cellspacing="1" style="width: 500px;" summary="G11 BPF Bands">
+<table border="0" cellpadding="1" cellspacing="1" style="width: 500px;" summary="G11 BPF Bands">
 	<tbody>
 		<tr>
 			<th>Bank Number</th>
