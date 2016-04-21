@@ -49,10 +49,10 @@ Inputs and outputs are bidirectional, and the banks of the G11 are switched via 
 
 # Schematics
 ## Power and Control
-[[https://github.com/baitisj/genesis-doc/blob/master/schematics/G11 Multi-Band Filter Board/G11 Multi-Band Power and Control.svg|alt=Power and Control]]
+[[https://github.com/baitisj/genesis-doc/blob/master/schematics/G11%20Multi-Band%20Filter%20Board/G11%20Multi-Band%20Filter%20Power%20and%20Control.svg|alt=Power and Control]]
 
 ## Bandpass Filters
-[[https://github.com/baitisj/genesis-doc/blob/master/schematics/G11 Multi-Band Filter Board/G11 Multi-Band Bandpass Filters.svg|alt=Bandpass Filters]]
+[[https://github.com/baitisj/genesis-doc/blob/master/schematics/G11%20Multi-Band%20Filter%20Board/G11%20Multi-Band%20Bandpass%20Filters.svg|alt=Bandpass Filters]]
 
 ## Low-pass Filters
-[[https://github.com/baitisj/genesis-doc/blob/master/schematics/G11 Multi-Band Filter Board/G11 Multi-Band Low-pass Filters.svg|alt=Low-pass Filters]]
+[[https://github.com/baitisj/genesis-doc/blob/master/schematics/G11%20Multi-Band%20Filter%20Board/G11%20Multi-Band%20Low%20Pass%20Filters.svg]]
