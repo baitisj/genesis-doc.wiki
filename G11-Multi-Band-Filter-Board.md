@@ -15,12 +15,12 @@ The **G11 Multi-Band Filter Board**, "G11 Multi BP/LPF," or "G11 All Band Switch
 		<tr>
 			<td>2</td>
 			<td>2.5-4.7</td>
-			<td>80, 60</td>
+			<td>80</td>
 		</tr>
 		<tr>
 			<td>3</td>
 			<td>4.7-8</td>
-			<td>40</td>
+			<td>60, 40</td>
 		</tr>
 		<tr>
 			<td>4</td>
