@@ -11,6 +11,7 @@ The Genesis family of software-defined radios are very high performance direct c
 * [[G3020]] Duo-band 20m/30m 5W four-crystal
 
 ## Add-ons and other goodies
+* [[G11 All Band]] includes relay bank-switched bandpass and lowpass filters for all HAM bands
 * [[GPA10]] Power Amplifier (for G59 or other radios)
 * [[LPC5]] RX-TX control board and low pass filter
 * [[Q5]] quartz crystal controlled 1W QRP transmitter
