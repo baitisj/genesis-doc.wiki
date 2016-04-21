@@ -1,4 +1,4 @@
-# G11 Multi-Band Filter Board Overview
+# Overview
 The **G11 Multi-Band Filter Board**, "G11 Multi BP/LPF," or "G11 All Band Switching" board allows the Genesis G11 to receive and transmit over the following frequencies / bands:
 <table border="0" cellpadding="1" cellspacing="1" style="width: 500px;" summary="G11 BPF Bands">
 	<tbody>
