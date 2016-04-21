@@ -48,3 +48,11 @@ The **G11 Multi-Band Filter Board**, "G11 Multi BP/LPF," or "G11 All Band Switch
 Inputs and outputs are bidirectional, and the banks of the G11 are switched via commands issued to the G11's microcontroller.
 
 # Schematics
+## Power and Control
+![Power and Control Circuit]([[https://github.com/baitisj/genesis-doc/blob/master/schematics/G11%20Multi-Band%20Filter%20Board/G11%20Multi-Band%20Power%20and%20Control.svg)
+
+## Bandpass Filters
+![Bandpass Filters]([[https://github.com/baitisj/genesis-doc/blob/master/schematics/G11%20Multi-Band%20Filter%20Board/G11%20Multi-Band%20Bandpass%20Filters.svg)
+
+## Low-pass Filters
+![Low-pass Filters]([[https://github.com/baitisj/genesis-doc/blob/master/schematics/G11%20Multi-Band%20Filter%20Board/G11%20Multi-Band%20Low-pass%20Filters.svg)
