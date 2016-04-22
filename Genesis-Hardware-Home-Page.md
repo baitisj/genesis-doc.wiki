@@ -17,6 +17,5 @@ The Genesis family of software-defined radios are very high performance direct c
 * [[Q5]] quartz crystal controlled 1W QRP transmitter
 * [[QR2S]] Multi-band four-crystal [QRSS](http://www.w0ch.net/qrss/qrss.htm) kit
 
-
-
-
+## Troubleshooting
+[[Image Rejection Adjustment]] needs to be performed if you see "mirrored" signals in the waterfall.
