@@ -1,4 +1,5 @@
 In a direct conversion SDR, a 
+# Troubleshooting
 
 ## If the image and carrier are **exactly** the same:
 
